@@ -30,9 +30,8 @@ In theStacc, the link **How to get a CompanyCam access token** in the connect wi
 1. Open **Library**, then click **Upload** (or open **Settings**).
 2. Find **CompanyCam** and click **Connect CompanyCam**.
 
-{/* Screenshot to add: images/integrations/companycam/1-connect.png */}
 <Frame caption="Find CompanyCam in Library and click Connect CompanyCam.">
-  <img src="/images/placeholder.svg" alt="Library upload window with the CompanyCam row and a Connect CompanyCam button" />
+  <img src="/images/integrations/companycam/1-connect.png" alt="Library upload window with the CompanyCam row and a Connect CompanyCam button" />
 </Frame>
 
 The connect window has three short steps.
@@ -41,9 +40,8 @@ The connect window has three short steps.
 
 Paste your token into **CompanyCam access token** and click **Continue**.
 
-{/* Screenshot to add: images/integrations/companycam/2-access-token.png (token field empty) */}
 <Frame caption="Step 1: paste your CompanyCam access token.">
-  <img src="/images/placeholder.svg" alt="Connect CompanyCam step 1 with the access token field" />
+  <img src="/images/integrations/companycam/2-access-token.png" alt="Connect CompanyCam step 1 with the access token field" />
 </Frame>
 
 If the token doesn't work, theStacc says so. Check you copied all of it, and paste it again.
@@ -58,9 +56,8 @@ Pick which photos should come in. theStacc shows every tag in your CompanyCam.
 
 Photos marked **internal** in CompanyCam are always skipped, whatever you pick.
 
-{/* Screenshot to add: images/integrations/companycam/3-photo-tags.png */}
 <Frame caption="Step 2: tick the tags of the photos you want.">
-  <img src="/images/placeholder.svg" alt="Connect CompanyCam step 2 with a list of tags, Select all, and Continue to CompanyCam projects" />
+  <img src="/images/integrations/companycam/3-photo-tags.png" alt="Connect CompanyCam step 2 with a list of tags, Select all, and Continue to CompanyCam projects" />
 </Frame>
 
 No tags yet? Add a tag to the photos you want in CompanyCam, then click **Check for tags again**.
@@ -76,9 +73,12 @@ Choose which jobs to bring photos from:
 
 Each CompanyCam project you bring in appears as a **folder** in your Library.
 
-{/* Screenshot to add: images/integrations/companycam/4-projects.png */}
+<Frame caption="Choose CompanyCam projects: search and tick the jobs you want.">
+  <img src="/images/integrations/companycam/4b-choose-projects.png" alt="Choose CompanyCam projects with a search box and a list of projects with addresses" />
+</Frame>
+
 <Frame caption="Step 3: all projects, or only the ones you choose.">
-  <img src="/images/placeholder.svg" alt="Connect CompanyCam step 3 with All active CompanyCam projects and Choose CompanyCam projects" />
+  <img src="/images/integrations/companycam/4-projects.png" alt="Connect CompanyCam step 3 with All active CompanyCam projects and Choose CompanyCam projects" />
 </Frame>
 
 Click **Start import**. The import starts straight away.
@@ -87,11 +87,14 @@ Click **Start import**. The import starts straight away.
 
 The CompanyCam row shows **Importing… N added** while photos come in. You can leave the page; the import keeps going.
 
+<Frame caption="The CompanyCam row while photos come in.">
+  <img src="/images/integrations/companycam/5-importing.png" alt="CompanyCam row showing Connected and Importing, 0 added" />
+</Frame>
+
 When it is done, open **Library**, click **Folders**, and you will see a folder for each CompanyCam project.
 
-{/* Screenshot to add: images/integrations/companycam/5-imported-folders.png */}
 <Frame caption="Each CompanyCam project arrives as a folder in your Library.">
-  <img src="/images/placeholder.svg" alt="Library Folders view with folders named after CompanyCam projects" />
+  <img src="/images/integrations/companycam/6-imported-folders.png" alt="Library Folders view with folders named after CompanyCam projects" />
 </Frame>
 
 AI writes a short description for every imported photo, so it can pick the right photo for each post. Whether AI may use the new photos right away follows your [New photos setting](/library/settings#new-photos).
@@ -100,7 +103,7 @@ AI writes a short description for every imported photo, so it can pick the right
 
 Once connected, theStacc checks CompanyCam about once a day and brings in new photos that match your tags and projects. Photos you already have are never added twice.
 
-Want them now? Click **Manage**, then **Import now**.
+Want them now? Click **Manage**, then **Import again**.
 
 ## Change what comes in
 
@@ -114,11 +117,15 @@ Saving starts an import right away with your new choices.
 
 Click **Manage** on the CompanyCam row to:
 
-- See when the **last import** ran and how many photos came in.
-- **Import now**.
+- See when the **last import** ran and what happened: photos added, photos already in your Library, internal photos skipped, and photos not ready in CompanyCam yet.
+- **Import again**.
 - **Edit import settings**.
 - **Replace access token**, if you made a new one or the old one stopped working.
 - **Disconnect**.
+
+<Frame caption="Manage: the last import, Edit import settings, Import again and Disconnect.">
+  <img src="/images/integrations/companycam/7-manage.png" alt="CompanyCam Import settings window with the last import results and Disconnect, Edit import settings and Import again buttons" />
+</Frame>
 
 ### Disconnect
 
@@ -132,7 +139,7 @@ New photos stop coming in. theStacc asks what to do with the photos already impo
 | What you see | What to do |
 |---|---|
 | **The CompanyCam access token needs to be replaced.** | The token was removed or changed in CompanyCam. Make a new one and click **Replace access token**. |
-| **The last import failed.** | Click **Fix import** or **Import now** to try again. If it keeps failing, contact us. |
+| **The last import failed.** | Click **Fix import** or **Import again** to try again. If it keeps failing, contact us. |
 | **These tags were not found: …** | A tag you picked was renamed or deleted in CompanyCam. Click **Manage**, then **Edit import settings**, and pick the tags again. |
 | **No photo tags yet** | Tag some photos in CompanyCam, then click **Check for tags again**. |
-| A photo is missing | Check it has one of your tags, isn't marked internal, and has finished processing in CompanyCam. Then click **Import now**. |
+| A photo is missing | Check it has one of your tags, isn't marked internal, and has finished processing in CompanyCam. Then click **Import again**. |
