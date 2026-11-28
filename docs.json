@@ -31,8 +31,16 @@
               "getting-started/key-concepts",
               "getting-started/accounts-workspaces",
               "getting-started/onboarding-first-steps",
-              "getting-started/troubleshooting-setup",
-              "getting-started/library"
+              "getting-started/troubleshooting-setup"
+            ]
+          },
+          {
+            "group": "Library",
+            "pages": [
+              "library/overview",
+              "library/folders",
+              "library/edit-photos",
+              "library/settings"
             ]
           },
           {
@@ -235,6 +243,7 @@
           "integrations/squarespace",
           "integrations/other-website",
           "integrations/custom-webhook",
+          "integrations/companycam",
           "integrations/managing-connections"
         ]
       },
@@ -317,6 +326,10 @@
     {
       "source": "/developers/connect-claude",
       "destination": "/developers/mcp/claude"
+    },
+    {
+      "source": "/getting-started/library",
+      "destination": "/library/overview"
     }
   ]
 }
