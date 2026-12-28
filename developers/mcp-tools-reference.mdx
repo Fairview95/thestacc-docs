@@ -440,6 +440,49 @@ Both require the location and post UUIDs. `gbp_publish` requests publication; `g
 
 Both use the long-call wrapper and name `gbp_publish_status` for recovery. Resolve returned approval, status or connection errors before retrying. Verify the destination and final publication state instead of treating `publishing` as a completed result.
 
+## Business Info and settings
+
+<p id="mcp-settings-reference" className="content-table-title">Business facts and content settings</p>
+<div role="region" aria-labelledby="mcp-settings-reference" tabIndex="0" className="content-table-scroll">
+<table aria-labelledby="mcp-settings-reference">
+<thead><tr><th scope="col">Tool</th><th scope="col">MCP scope</th><th scope="col">Use</th></tr></thead>
+<tbody>
+<tr><th scope="row"><code>get_business_info</code></th><td><code>settings:read</code></td><td>Read Business Info and opening hours</td></tr>
+<tr><th scope="row"><code>update_business_info</code></th><td><code>settings:write</code></td><td>Change Business Info</td></tr>
+<tr><th scope="row"><code>update_opening_hours</code></th><td><code>settings:write</code></td><td>Change the weekly opening hours</td></tr>
+<tr><th scope="row"><code>get_content_settings</code></th><td><code>settings:read</code></td><td>Read how blogs are written</td></tr>
+<tr><th scope="row"><code>update_content_settings</code></th><td><code>settings:write</code></td><td>Change how blogs are written</td></tr>
+<tr><th scope="row"><code>update_project</code></th><td><code>settings:write</code></td><td>Rename the project or set its time zone</td></tr>
+</tbody>
+</table>
+</div>
+
+theStacc writes future content from these facts, so check a change before you let the assistant save it. Content that is already written stays as it is.
+
+Each update tool changes only the fields it receives and returns their previous values, so you can ask the assistant to put them back. A list, such as services or competitors, replaces the whole saved list.
+
+These tools do not change publishing mode, automatic generation, compliance, billing or connected accounts. Change those in the app.
+
+### update\_business\_info
+
+All fields are optional; send at least one:
+
+- `business_name`, `website_url`, `phone` (with country code), `description` (up to 5,000 characters), `category`, `business_type`, `has_physical_location`
+- `services`, `main_services` (up to 5), `pain_points`, `target_audience`, `competitors`, `target_locations`
+- `brand_tone`, `brand_colors` (hex), `brand_fonts`, `logo_url` (a public image link; theStacc keeps a copy)
+
+Send `null` for `phone` or `logo_url` to remove it.
+
+### update\_opening\_hours
+
+Send only the days to change, `mon` to `sun`: `{ "open": "09:00", "close": "17:00" }`, or `null` for closed. Times use 15-minute steps in the business's time zone. One day holds one period, so sending a day replaces a saved break.
+
+If the hours were changed elsewhere at the same moment, the save is refused. Read them again and retry.
+
+### update\_content\_settings
+
+`writing_style`, `article_length`, `image_style`, `include_youtube_videos`, `youtube_channel_url`, `include_ctas`, `cta_links`, `include_internal_links`, `include_competitor_links`, `competitor_mentions` and `excluded_topics`. A new call-to-action link to a page that does not exist is refused.
+
 ## Tools that run in the background
 
 Use the read appropriate to the operation. A status tool can report failure as well as progress; do not poll indefinitely or start another paid request merely because a response was lost.
