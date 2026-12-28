@@ -475,7 +475,7 @@ Send `null` for `phone` or `logo_url` to remove it.
 
 ### update\_opening\_hours
 
-Send only the days to change, `mon` to `sun`: `{ "open": "09:00", "close": "17:00" }`, or `null` for closed. Times use 15-minute steps in the business's time zone. One day holds one period, so sending a day replaces a saved break.
+Send only the days to change, `mon` to `sun`: `{ "open": "09:00", "close": "17:00" }`, or `null` for closed. Times use 15-minute steps in the business's time zone. For a day with a break, send text such as `"09:00-12:00, 13:00-17:00"`.
 
 If the hours were changed elsewhere at the same moment, the save is refused. Read them again and retry.
 
