@@ -65,9 +65,12 @@ Scopes distinguish reading, writing and publishing. A scope permits the correspo
 <tr><th scope="row">Social</th><td><code>social:read</code></td><td><code>social:write</code>, <code>social:publish</code></td></tr>
 <tr><th scope="row">Google Business Profile</th><td><code>gbp:read</code></td><td><code>gbp:write</code>, <code>gbp:publish</code></td></tr>
 <tr><th scope="row">SEO and keywords</th><td><code>seo:read</code></td><td><code>seo:write</code>, <code>keywords:write</code></td></tr>
+<tr><th scope="row">Business Info and settings</th><td><code>settings:read</code></td><td><code>settings:write</code></td></tr>
 </tbody>
 </table>
 </div>
+
+Connections made before December 28, 2026 do not have the Business Info and settings permissions. Disconnect and connect again, or create a new key, to add them.
 
 Choose the scopes needed for your task. Do not infer that a publishing scope automatically grants writing or reading: review the actual granted set. For a missing permission, inspect the reported `missing_scope` detail and ask the project owner or admin to authorize an appropriate connection.
 
